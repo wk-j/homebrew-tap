@@ -1,6 +1,6 @@
 cask "font-m-plus-code-taper-color" do
-  version "1.1.0"
-  sha256 "438ae8d5b8704c0a982ee0e70405d323d133048d2c6a174773f79ca81dbb56c1"
+  version "1.1.1"
+  sha256 "2e76c652008a7c20030d615ce9c272e03573123c961e05f587ad9ac537c3085a"
 
   url "https://github.com/wk-j/m-plus-code-taper/releases/download/v#{version}/MPLUSCodeTaperColor.zip"
   name "M PLUS Code Taper Color"

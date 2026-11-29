@@ -1,6 +1,6 @@
 cask "font-m-plus-code-taper" do
-  version "1.0.0"
-  sha256 "9fc3a12ba0ba1e4b90e937c11a0fa9d75487e57f310c56b3667846951c7b8dd4"
+  version "1.1.1"
+  sha256 "9a6c471a12983b76f73423e8be85f4cb149c7547b28338beed01b1e36830fc7c"
 
   url "https://github.com/wk-j/m-plus-code-taper/releases/download/v#{version}/MPLUSCodeTaper.zip"
   name "M PLUS Code Taper"
