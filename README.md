@@ -136,3 +136,16 @@ brew install --cask wk-j/tap/font-m-plus-code-taper
 
 Installs `MPLUSCodeTaper-Regular.ttf` and `MPLUSCodeTaper-Bold.ttf` into
 `~/Library/Fonts`; pick **M PLUS Code Taper** in your editor or terminal.
+
+### font-m-plus-code-taper-color
+
+Color (COLRv0) variant of M PLUS Code Taper, with a two-layer drop shadow and
+four palettes. Regular and Bold; installs alongside M PLUS Code Taper. Source:
+[wk-j/m-plus-code-taper](https://github.com/wk-j/m-plus-code-taper).
+
+```sh
+brew install --cask wk-j/tap/font-m-plus-code-taper-color
+```
+
+Installs `MPLUSCodeTaperColor-Regular.ttf` and `MPLUSCodeTaperColor-Bold.ttf`
+into `~/Library/Fonts`; pick **M PLUS Code Taper Color**.
