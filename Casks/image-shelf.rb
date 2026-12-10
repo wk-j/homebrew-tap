@@ -1,6 +1,6 @@
 cask "image-shelf" do
-  version "0.5.5"
-  sha256 "48bb804728fc76290c6ec9baa790f2d1e3e38becbfedd0233c8060de3d69b5e8"
+  version "0.5.6"
+  sha256 "0488c9c1d11c0a255d9ac447b6af856729b66e4d1636d909788bc68d918c666d"
 
   url "https://github.com/wk-j/image-shelf/releases/download/v#{version}/image-shelf-#{version}-macos-arm64.zip"
   name "Image Shelf"
